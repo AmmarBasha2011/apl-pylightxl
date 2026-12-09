@@ -1,20 +1,20 @@
 {
-  "name": "pylightxl",
-  "package": "pylightxl",
-  "version": "1.0.0",
-  "title": "مكتبة pylightxl — مكتبة pylightxl للغة APL للغة APL",
-  "description": "مكتبة pylightxl للغة APL. كلمات عربية للغة APL تلف حزمة pylightxl.",
-  "entry": "pylightxl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylightxl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylightxl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylightxl"
+ "name": "pylightxl",
+ "package": "pylightxl",
+ "version": "1.0.0",
+ "title": "مكتبة pylightxl للغة APL",
+ "description": "مكتبة pylightxl للغة APL. كلمات عربية للغة APL تلف حزمة pylightxl.",
+ "entry": "pylightxl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylightxl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylightxl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylightxl"
 }
